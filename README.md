@@ -200,3 +200,15 @@ Preview: 200 OK
   "__v": 0
 }
 </pre>
+
+<hr />
+
+<h3 align="center">Configuração</h3>
+
+A conexão com o MongoDB vem da variável `MONGO_CONNECTION`. Sem ela, a API usa um MongoDB local. O `.env.example` lista as variáveis.
+
+```bash
+npm install
+npx tsc
+MONGO_CONNECTION="mongodb://localhost:27017/urlshortener" npm run dev
+```
